@@ -5,8 +5,8 @@
 - 🗿 I'm currently working on:
   - 🎓 Continuous upskilling of my coding practices and tool knowledge for my day job
   - 💍 My wedding website
-  - 🗺️ A mini terminal based 4X game
-  - 🦜 Adapting to the occasionally hyper-intelligent stocastic parrot
+  - 🗺️ A terminal based mini 4X game
+  - 🦜 Adapting to the occasionally hyper-intelligent (and very expensive) stocastic parrot
 - 📫 You can reach me via:
   - 💼 [Linked-In](https://www.linkedin.com/in/henry-stuklis/)
   - 📧 Email <henry.stuklis@gmail.com>
