@@ -1,16 +1,11 @@
-## Hi there 👋
+## Glad you stopped by 🍊😸👋
 
-<!--
-**henstuk/henstuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐅 Hi I'm [@henstuk](https://github.com/henstuk/), nice to meet you
+- 🏖️ I'm an Aussie data and software dev
+- 🗿 I'm currently working on:
+  - 🎓 Continuous upskilling of my coding practices/tools for my day job
+  - 🗺️ A mini terminal based 4X game
+  - 🦜 Adapting to the hyper-intelligent stocastic parrot
+- 📫 You can reach me via:
+  - 💼 [Linked-In](https://www.linkedin.com/in/henry-stuklis/)
+  - 📧 Email <henry.stuklis@gmail.com>
